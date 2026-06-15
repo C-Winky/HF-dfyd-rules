@@ -1,0 +1,90 @@
+<svg width="900" height="520" viewBox="0 0 900 520" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#F6FFF4"/>
+      <stop offset="0.5" stop-color="#EEFFE5"/>
+      <stop offset="1" stop-color="#FFFFFF"/>
+    </linearGradient>
+    <linearGradient id="limeWave" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#AEF400"/>
+      <stop offset="0.55" stop-color="#7FE7B0"/>
+      <stop offset="1" stop-color="#FFFFFF"/>
+    </linearGradient>
+    <linearGradient id="bottle" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#FFFFFF"/>
+      <stop offset="0.34" stop-color="#DBFFE6"/>
+      <stop offset="1" stop-color="#8EE9BA"/>
+    </linearGradient>
+    <linearGradient id="compact" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#C4F542"/>
+      <stop offset="1" stop-color="#70E3A5"/>
+    </linearGradient>
+    <linearGradient id="box" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#FFF8C9"/>
+      <stop offset="0.5" stop-color="#B7F56C"/>
+      <stop offset="1" stop-color="#74E5B4"/>
+    </linearGradient>
+    <linearGradient id="tube" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#FFFFFF"/>
+      <stop offset="0.54" stop-color="#FFE9A7"/>
+      <stop offset="1" stop-color="#C4F542"/>
+    </linearGradient>
+    <filter id="productShadow" x="-40%" y="-40%" width="180%" height="180%" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="20" stdDeviation="16" flood-color="#2C5B24" flood-opacity="0.2"/>
+    </filter>
+    <filter id="softShadow" x="-40%" y="-40%" width="180%" height="180%" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="12" stdDeviation="10" flood-color="#2C5B24" flood-opacity="0.16"/>
+    </filter>
+  </defs>
+
+  <rect width="900" height="520" fill="url(#bg)"/>
+  <circle cx="160" cy="126" r="144" fill="#AEF400" fill-opacity="0.52"/>
+  <circle cx="704" cy="102" r="194" fill="#7FE7B0" fill-opacity="0.36"/>
+  <path d="M0 390C150 290 292 454 430 334C554 226 728 262 900 172V520H0V390Z" fill="url(#limeWave)" fill-opacity="0.52"/>
+  <circle cx="462" cy="454" r="240" fill="#AEF400" fill-opacity="0.12"/>
+
+  <g filter="url(#productShadow)">
+    <g transform="translate(618 72) rotate(8)">
+      <rect x="22" y="0" width="52" height="42" rx="13" fill="#83D8AE"/>
+      <rect x="0" y="36" width="96" height="206" rx="28" fill="url(#bottle)"/>
+      <path d="M14 36H42C24 86 23 162 42 242H14C-5 174 -4 96 14 36Z" fill="white" fill-opacity="0.52"/>
+      <rect x="22" y="104" width="52" height="46" rx="23" fill="white" fill-opacity="0.72"/>
+    </g>
+  </g>
+
+  <g filter="url(#productShadow)">
+    <g transform="translate(520 238) rotate(-12)">
+      <rect width="150" height="112" rx="34" fill="url(#compact)"/>
+      <circle cx="75" cy="56" r="32" fill="white" fill-opacity="0.76"/>
+      <circle cx="75" cy="56" r="18" fill="#102014" fill-opacity="0.1"/>
+      <path d="M18 16C40 8 83 7 128 17" stroke="white" stroke-opacity="0.54" stroke-width="10" stroke-linecap="round"/>
+    </g>
+  </g>
+
+  <g filter="url(#productShadow)">
+    <g transform="translate(128 122) rotate(-8)">
+      <rect width="134" height="164" rx="28" fill="url(#box)"/>
+      <path d="M18 0H58C39 51 39 110 58 164H18C-2 110 -2 51 18 0Z" fill="white" fill-opacity="0.56"/>
+      <rect x="26" y="118" width="82" height="16" rx="8" fill="#102014" fill-opacity="0.14"/>
+    </g>
+  </g>
+
+  <g filter="url(#softShadow)">
+    <g transform="translate(282 226) rotate(14)">
+      <rect width="76" height="168" rx="34" fill="url(#tube)"/>
+      <path d="M12 8C28 2 47 2 64 8V96C49 88 28 88 12 96V8Z" fill="white" fill-opacity="0.48"/>
+      <rect x="14" y="126" width="48" height="32" rx="16" fill="white" fill-opacity="0.66"/>
+    </g>
+  </g>
+
+  <g filter="url(#softShadow)">
+    <g transform="translate(704 258) rotate(10)">
+      <rect x="28" y="0" width="86" height="150" rx="24" fill="#FFF4C5"/>
+      <rect x="0" y="62" width="130" height="120" rx="32" fill="#D8FF8D"/>
+      <path d="M16 78H52C34 116 34 146 52 182H16C0 150 0 110 16 78Z" fill="white" fill-opacity="0.46"/>
+      <rect x="34" y="116" width="64" height="17" rx="8.5" fill="#102014" fill-opacity="0.12"/>
+    </g>
+  </g>
+
+  <rect width="900" height="520" fill="white" fill-opacity="0.18"/>
+</svg>
